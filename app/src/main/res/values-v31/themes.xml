@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Lyriq.Launch" parent="Theme.Lyriq">
+        <item name="android:windowSplashScreenBackground">@color/lyriq_midnight</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>
