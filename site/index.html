@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lyriq · Android music player by Akhil P</title>
+<meta name="description" content="An Android music player with an album carousel, Magic Shuffle and Echo listening history. Explore the Kotlin source or try the preview.">
+<link rel="icon" href="/icon.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 85% 24%,#202957,transparent 56%),#070a13;color:#f2f6ff;font:17px/1.55 system-ui,sans-serif}
+header,main,footer{width:min(88%,1180px);margin:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:32px 0;font-size:15px}
+header img{width:94px;display:block}
+main{min-height:calc(100svh - 196px);display:grid;align-items:center;grid-template-columns:1.1fr 1fr;gap:6%;padding:44px 0 65px}
+a{color:inherit;text-underline-offset:4px}a:hover{color:#9deaff}
+small{font:600 12px/1.5 system-ui;text-transform:uppercase;letter-spacing:.18em;color:#97deff}
+h1{font-size:clamp(50px,6vw,92px);line-height:1;letter-spacing:-.064em;margin:24px 0 30px;font-weight:650}
+p{max-width:49ch;color:#c8d0e8}
+.cta{display:inline-block;margin:18px 0 8px;background:linear-gradient(110deg,#aff3fc,#98b8ff);padding:15px 26px;border-radius:60px;color:#07152b;font-size:16px;font-weight:700;text-decoration:none}
+.cta:hover{color:#09112a;filter:brightness(1.14)}
+.note,footer{font-size:14px;color:#a3afc9}
+footer{border-top:1px solid #ffffff24}
+.record{display:grid;place-items:center;aspect-ratio:1;position:relative;border-radius:50%;background:repeating-radial-gradient(transparent 0 2px,#0007 2px 3px,#ffffff17 3px 4px),conic-gradient(from 17deg,#080b19,#7f9cb4 12%,#172440 17%,#08091a 28%,#443f77 40%,#060713 48%,#87aabb 63%,#151632 71%,#060712 78%,#36325b 91%,#080b19);box-shadow:0 35px 60px #0009,0 0 0 6px #0c0e19,0 0 0 7px #818ba6}
+.record img{width:42%;border-radius:50%;box-shadow:0 0 0 10px #050716,0 0 0 12px #fff3}
+.record:after{content:"";position:absolute;inset:0;border-radius:50%;border-top:2px solid #b4ecff;animation:turn 8s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.record:after{animation:none}}
+@media(max-width:760px){main{display:flex;flex-direction:column-reverse;align-items:start;gap:40px;padding:14px 0 32px}.record{width:55vw;align-self:center}header{padding:24px 0}h1{margin:15px 0 18px}.cta{margin:10px 0 0}}
+</style>
+<header><img src="/wordmark.svg" alt="Lyriq"><a href="https://github.com/akhil-codez/Lyriq">Source on GitHub ↗</a></header>
+<main>
+<section>
+<small>Android 7.0+ &nbsp; / &nbsp; Version 1.1</small>
+<h1>Start with<br>an album cover.</h1>
+<p>Flip through your music in a 3D carousel. As each record comes into focus, Lyriq picks up the colors of its cover.</p>
+<p>Magic Shuffle spaces out repeat artists and albums. Open Echo to see which tracks you played most and which ones you spent the longest listening to.</p>
+<a class="cta" href="https://github.com/akhil-codez/Lyriq/releases/download/v1.1-preview/Lyriq-debug.apk">Download debug APK ↓</a>
+<p class="note">23.1 MB · Android test build. Use sample tracks on a test device and keep personal server credentials out of this preview.</p>
+</section>
+<div class="record" aria-hidden="true"><img src="/icon.svg" alt=""></div>
+</main>
+<footer><span>Built by <a href="https://github.com/akhil-codez">Akhil P</a></span><a href="https://github.com/akhil-codez/Lyriq/releases/tag/v1.1-preview">Build details ↗</a></footer>
+</html>
